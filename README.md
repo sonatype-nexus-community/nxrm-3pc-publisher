@@ -125,6 +125,22 @@ go install github.com/sonatype-nexus-community/nxrm-3pc-publisher@latest
 Or download a prebuilt binary from the [releases page](https://github.com/sonatype-nexus-community/nxrm-3pc-publisher/releases).
 Release checksums (`*_SHA256SUMS`) are GPG-signed.
 
+### Container
+
+A multi-arch image is published to Docker Hub. It contains only the binary and
+CA certificates, and runs as a non-root user. By default it runs `serve` with
+the config at `/etc/nxrm-3pc-publisher/config.yaml`:
+
+```
+docker run -p 8443:8443 \
+  -v "$PWD/config.yaml:/etc/nxrm-3pc-publisher/config.yaml:ro" \
+  sonatypecommunity/nxrm-3pc-publisher:<version>
+```
+
+Pass AWS credentials through the usual environment variables or a task or
+instance role. To run another command, replace the arguments, for example
+`... <image> backfill -config /etc/nxrm-3pc-publisher/config.yaml -repository <repo>`.
+
 ### Configuration
 
 All three commands read a YAML config file (`-config`). See

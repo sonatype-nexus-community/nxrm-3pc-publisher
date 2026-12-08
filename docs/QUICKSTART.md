@@ -177,6 +177,8 @@ and logged, never overwritten. Running the same command twice is safe.
    nxrm-3pc-publisher serve -config config.yaml -log-format json
    ```
 
+   To run it as a container instead, see [Container](../README.md#container).
+
 3. In NXRM, open Settings → Capabilities and create a **Webhook: Repository**
    capability with:
    - Repository: your hosted repository

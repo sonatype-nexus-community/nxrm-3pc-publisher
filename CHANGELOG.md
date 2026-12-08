@@ -6,6 +6,13 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Container image (`sonatypecommunity/nxrm-3pc-publisher`) for `linux/amd64`
+  and `linux/arm64`, built from a new `Dockerfile` on `scratch`, published to
+  Docker Hub by the release workflow. The workflow can also be run manually to
+  publish a pre-release tag.
+
 ## [0.1.0] - 2026-10-02
 
 First public release.

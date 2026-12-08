@@ -1,0 +1,17 @@
+# Keep local config (which may hold real credentials) and build output out of
+# the build context.
+.git
+.github
+.claude
+.idea
+.vscode
+.DS_Store
+
+config.yaml
+config.local.yaml
+out/
+dist/
+/nxrm-3pc-publisher
+*.test
+*.out
+*.md
